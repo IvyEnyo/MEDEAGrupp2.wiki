@@ -9,3 +9,5 @@ Använda skärmarna som de är, utan sensorer eller annan interaktiv teknik
 
 **Arbeta med tid och plats i första hand (baserat på dagar, tider på dagen etc.)**  
 Skattjakten (fungerar bäst på eventdagen) och Gubben som drar/trycker ut informationen   
+
+**Välj ett slutgiltigt koncept av de 5**  
