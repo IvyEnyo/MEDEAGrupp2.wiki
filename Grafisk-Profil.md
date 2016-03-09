@@ -1,0 +1,1 @@
+![alt tag] (https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/Wiki%20images/Grafisk%20Profil.jpg?raw=true)
