@@ -1,1 +1,1 @@
-![alt tag] (https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/Wiki%20images/Grafisk%20Profil.jpg?raw=true)
+![alt tag] (https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/Grafisk%20Profil.jpg?raw=true)
