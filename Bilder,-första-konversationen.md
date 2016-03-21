@@ -1,0 +1,6 @@
+![](https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/Gubbe1.1.jpg)
+![](https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/Gubbe1.2.jpg)
+![](https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/Gubbe1.3.jpg)
+![](https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/Gubbe2.1.jpg)
+![](https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/Gubbe2.2.jpg)
+![](https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/Gubbe2.3.jpg)
