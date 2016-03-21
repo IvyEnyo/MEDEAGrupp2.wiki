@@ -1,10 +1,7 @@
 ## Grupp 2 MEDEA 
 
+För att locka fler folk till MEDEAS skärmar så har vi valt att ha en rullande konversation mellan två streckgubbar på två av skärmarna. Mittenskärmen ska vara en "infoskärm" där all information om kommande event skall stå.
 
-![](https://github.com/IvyEnyo/MEDEAGrupp2/blob/master/src/img/forvirrad.jpg?raw=true)
+![](http://i.imgur.com/XwHtz7Z.jpg)
 
-Helena  
-Herman  
-Hampus  
-Marcus  
-Madeleine  
+
